@@ -232,7 +232,7 @@ export default function App() {
               },
               {
                 q: '我的 Token 用完了怎么办？',
-                a: 'Femai 共学营会持续补充 Token，不用担心！如果使用过程中出现 API 额度相关的提示，及时联系助教就好。',
+                a: 'Femai 共学营有Token渠道，不用担心！如果学习过程中出现token焦虑可以优先使用免费ai工具解决低难度问题',
               },
               {
                 q: '装好之后怎么每次启动 Claude Code？',
